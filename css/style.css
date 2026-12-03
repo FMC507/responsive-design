@@ -142,3 +142,23 @@ header {
 .child:hover .label {
     display: block;
 } */
+
+/* Truy vấn #1: Chế độ xem trên máy tính bảng (từ 772px trở lên) */
+@media screen and (min-width: 772px) {
+  div {
+    display: inline-block;
+    width: 45vw;
+    vertical-align: top; /* Tùy chọn: giúp các thẻ div căn thẳng hàng phía trên */
+  }
+
+  img {
+    max-height: 30vh;
+  }
+}
+
+/* Truy vấn #2: Chế độ xem màn hình lớn (từ 998px trở lên) */
+@media screen and (min-width: 998px) {
+  div {
+    width: 30vw;
+  }
+}
